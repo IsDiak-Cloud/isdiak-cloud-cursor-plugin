@@ -1,0 +1,21 @@
+{
+  "name": "isdiak-cloud",
+  "version": "1.0.1",
+  "description": "Manage IsDiak Cloud web apps, DNS zones and records, domains and professional mailboxes from Cursor, through the official IsDiak Cloud MCP server (OAuth sign-in, no API key to copy).",
+  "author": {
+    "name": "IsDiak Consulting",
+    "email": "support@isdiak.cloud"
+  },
+  "homepage": "https://www.isdiak.cloud/docs/en/api-publique/mcp",
+  "repository": "https://github.com/IsDiak-Cloud/isdiak-cloud-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "isdiak",
+    "cloud",
+    "hosting",
+    "dns",
+    "domains",
+    "email",
+    "mcp"
+  ]
+}
