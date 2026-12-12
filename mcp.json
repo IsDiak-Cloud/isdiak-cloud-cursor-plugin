@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "isdiak-cloud": {
+      "url": "https://mcp.isdiak.cloud/mcp/isdiak/cloud/v1"
+    }
+  }
+}
